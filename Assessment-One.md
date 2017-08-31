@@ -1,0 +1,27 @@
+Assessment One
+
+1.C
+2.D
+3.C
+4.A
+5.C
+6.B
+7.A D
+8.B
+9.B
+10.A B 
+11.B C 
+12.A B D
+13.A
+14.D
+15.A
+16.A C E
+17.D
+18.B C
+19.A D 
+20.A D F
+21.D
+22.A F
+23.A E 
+24.C
+25.B
